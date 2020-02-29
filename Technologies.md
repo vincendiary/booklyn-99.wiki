@@ -2,12 +2,12 @@
 
 ## Database
 
-PostgreSQL.
+`PostgreSQL`
 
 ## Backend
 
-I am debating between `Java` and `Python` which use `Spring` and `Django`, respectively. Let me know what you think.
+`NodeJS`
 
 ## Frontend
 
-We're going to be using `Node.js` as a server for sure but I also want to implement a `React` frontend since it's plays much more nicely with multiple components. Let me know what you think.
+We're going to be using `NodeJS` as a server for sure but I also want to implement a `React` frontend since it's plays much more nicely with multiple components. Let me know what you think.
