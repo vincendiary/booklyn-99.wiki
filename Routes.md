@@ -1,13 +1,13 @@
 # SERVER SIDE
 
-## 8081/login?username&password
+## :8082/login?username&password
 
 - if valid user
     - returns {status: 1, auth_key="X"}
 - else
     - returns {status: 0}
 
-## 8081/books?store&author&isbn&genre&title&tags
+## :8082/books?store&author&isbn&genre&title&tags
 
 - partial match all except isbn, genre, store name
 - returns {array of book objects}
@@ -16,19 +16,19 @@
 {book_id:"X", publisher_id:"X", title:"X", author:"X", isbn:"X", genre:"X", final_price:"X", quantity:"X", tags:"X"}
 ```
 
-## 8081/books/:book_id
+## :8082/books/:book_id
 
 ```js 
 {book_id:"X", publisher_id:"X", title:"X", author:"X", isbn:"X", genre:"X", final_price:"X", quantity:"X", tags:"X"}
 ```
 
-## 8081/user
+## :8082/user
 
 ```js
 {username: X, first_name: X, last_name: X, address: X, email: X, phone_number: X, gender: X, age: X}
 ```
 
-## 8081/user/orders
+## :8082/user/orders
 
 ```js
 {array of order objects}
@@ -38,7 +38,7 @@
 {order_id: X, tracking_number: X, title: X, quantity: X, date: X}
 ```
 
-## 8081/user/orders/:order_id/
+## :8082/user/orders/:order_id/
 
 - order detail page, assume I'm copying the columns word for word
 
