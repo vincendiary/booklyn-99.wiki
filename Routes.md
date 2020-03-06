@@ -17,19 +17,47 @@ Lists all routes for both backend and frontend APIs
 - returns {array of book objects}
 - book object
 ```js 
-{book_id:"X", publisher_id:"X", title:"X", author:"X", isbn:"X", genre:"X", final_price:"X", quantity:"X", tags:"X"}
+{
+    book_id: X,
+    publisher_id: X,
+    title: X,
+    author: X,
+    isbn: X,
+    genre: X,
+    final_price: X,
+    quantity: X,
+    tags: [X]
+}
 ```
 
 ### /books/:book_id
 
 ```js 
-{book_id:"X", publisher_id:"X", title:"X", author:"X", isbn:"X", genre:"X", final_price:"X", quantity:"X", tags:"X"}
+{
+    book_id: X,
+    publisher_id: X,
+    title: X,
+    author: X,
+    isbn: X,
+    genre: X,
+    final_price: X,
+    quantity: X,
+    tags: [X]
+}
 ```
 
 ### /user
 
 ```js
-{username: X, first_name: X, last_name: X, address: X, email: X, phone_number: X, gender: X, age: X}
+{
+    username: X,
+    first_name: X,
+    last_name: X,
+    address: X,
+    email: X,
+    phone_number: X,
+    gender: X,
+    age: X}
 ```
 
 ### /user/orders
@@ -39,7 +67,13 @@ Lists all routes for both backend and frontend APIs
 ```
 - order object
 ```js
-{order_id: X, tracking_number: X, title: X, quantity: X, date: X}
+{
+    order_id: X,
+    tracking_number: X,
+    title: X,
+    quantity: X,
+    date: X
+}
 ```
 
 ### /user/orders/:order_id/
