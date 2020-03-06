@@ -2,16 +2,16 @@
 
 Lists all routes for both backend and frontend APIs
 
-## Backend
+## Backend (8081)
 
-### :8081/login?username&password
+### /login?username&password
 
 - if valid user
     - returns {status: 1, auth_key="X"}
 - else
     - returns {status: 0}
 
-### :8081/books?store&author&isbn&genre&title&tags
+### /books?store&author&isbn&genre&title&tags
 
 - partial match all except isbn, genre, store name
 - returns {array of book objects}
@@ -20,19 +20,19 @@ Lists all routes for both backend and frontend APIs
 {book_id:"X", publisher_id:"X", title:"X", author:"X", isbn:"X", genre:"X", final_price:"X", quantity:"X", tags:"X"}
 ```
 
-### :8081/books/:book_id
+### /books/:book_id
 
 ```js 
 {book_id:"X", publisher_id:"X", title:"X", author:"X", isbn:"X", genre:"X", final_price:"X", quantity:"X", tags:"X"}
 ```
 
-### :8081/user
+### /user
 
 ```js
 {username: X, first_name: X, last_name: X, address: X, email: X, phone_number: X, gender: X, age: X}
 ```
 
-### :8081/user/orders
+### /user/orders
 
 ```js
 {array of order objects}
@@ -42,7 +42,7 @@ Lists all routes for both backend and frontend APIs
 {order_id: X, tracking_number: X, title: X, quantity: X, date: X}
 ```
 
-### :8081/user/orders/:order_id/
+### /user/orders/:order_id/
 
 - order detail page, assume I'm copying the columns word for word
 
