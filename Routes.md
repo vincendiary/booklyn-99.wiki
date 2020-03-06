@@ -1,6 +1,6 @@
 # Routes
 
-Lists all routes for both backend and frontend APIs
+Contains a complete list of all routes for both [backend](#backend-8081) and [frontend](#frontend-8080) servers
 
 ## Backend (8081)
 
@@ -80,4 +80,28 @@ Lists all routes for both backend and frontend APIs
 
 - order detail page, assume I'm copying the columns word for word
 
-## Frontend
+## Frontend (8080)
+
+### /
+
+- landing page
+
+### /account
+
+### /account/orders
+
+### /account/orders/:order_id
+
+### /books
+
+### /books/:book_id
+
+### /cart
+
+### /cart/checkout
+
+### /manage
+
+### /manage/books
+
+### /manage/reports
