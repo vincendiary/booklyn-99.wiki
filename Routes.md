@@ -57,7 +57,8 @@ Contains a complete list of all routes for both [backend](#backend-8081) and [fr
     email: X,
     phone_number: X,
     gender: X,
-    age: X}
+    age: X
+}
 ```
 
 ### /user/orders
