@@ -1,5 +1,7 @@
 # Routes
 
+Lists all routes for both backend and frontend APIs
+
 ## Backend
 
 ### :8081/login?username&password
